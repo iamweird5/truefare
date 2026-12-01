@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:34+00:00",
+ "updated": "2026-12-01T01:16+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -10,32 +10,32 @@
    "cur": "CAD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-04",
-   "return": "2027-01-25",
+   "depart": "2027-01-05",
+   "return": "2027-01-26",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 2119,
+     "price": 1993,
      "currency": "CAD",
      "airline": "American and British Airways",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2318,
+     "price": 2063,
      "currency": "CAD",
-     "airline": "Air Canada and United",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "airline": "American and British Airways",
+     "stops": 2,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2371,
+     "price": 2113,
      "currency": "CAD",
-     "airline": "Air France",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "airline": "American and British Airways",
+     "stops": 2,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     }
    ],
    "stale": false
@@ -49,32 +49,32 @@
    "cur": "CAD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-04",
-   "return": "2027-01-25",
+   "depart": "2027-01-05",
+   "return": "2027-01-26",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 2022,
+     "price": 1792,
      "currency": "CAD",
-     "airline": "American and British Airways",
+     "airline": "Air Canada and Emirates",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2247,
+     "price": 1825,
      "currency": "CAD",
-     "airline": "Air France",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "airline": "Air Canada and Emirates",
+     "stops": 2,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2257,
+     "price": 2017,
      "currency": "CAD",
      "airline": "American and British Airways",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-05+through+2027-01-26&curr=CAD&hl=en"
     }
    ],
    "stale": false
@@ -116,7 +116,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+YVR+to+DEL+on+2027-01-04+through+2027-01-25&curr=CAD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "jfk-del",
@@ -127,32 +127,32 @@
    "cur": "USD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-04",
-   "return": "2027-01-25",
+   "depart": "2027-01-05",
+   "return": "2027-01-26",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1286,
+     "price": 1049,
      "currency": "USD",
-     "airline": "Air India",
-     "stops": 0,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
+     "airline": "Etihad",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1291,
+     "price": 1099,
      "currency": "USD",
-     "airline": "LOT",
+     "airline": "Etihad",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1408,
+     "price": 1185,
      "currency": "USD",
-     "airline": "Lufthansa",
+     "airline": "Etihad",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
     }
    ],
    "stale": false
@@ -166,32 +166,32 @@
    "cur": "USD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-04",
-   "return": "2027-01-25",
+   "depart": "2027-01-05",
+   "return": "2027-01-26",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1095,
+     "price": 1024,
      "currency": "USD",
-     "airline": "Qatar Airways",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
-    },
-    {
-     "source": "Google Flights",
-     "price": 1117,
-     "currency": "USD",
-     "airline": "Ethiopian",
+     "airline": "American and Etihad",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1315,
+     "price": 1024,
      "currency": "USD",
-     "airline": "Turkish Airlines and IndiGo",
+     "airline": "JetBlue and Etihad",
+     "stops": 2,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
+    },
+    {
+     "source": "Google Flights",
+     "price": 1032,
+     "currency": "USD",
+     "airline": "Etihad",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-04+through+2027-01-25&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-05+through+2027-01-26&curr=USD&hl=en"
     }
    ],
    "stale": false
@@ -205,35 +205,35 @@
    "cur": "CAD",
    "ahead": 28,
    "stay": 10,
-   "depart": "2026-12-26",
-   "return": "2027-01-05",
+   "depart": "2026-12-29",
+   "return": "2027-01-08",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1685,
-     "currency": "CAD",
-     "airline": "Porter Airlines and Air Transat",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-26+through+2027-01-05&curr=CAD&hl=en"
-    },
-    {
-     "source": "Google Flights",
-     "price": 1751,
+     "price": 968,
      "currency": "CAD",
      "airline": "Air Canada",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-26+through+2027-01-05&curr=CAD&hl=en"
+     "stops": 0,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1787,
+     "price": 1036,
      "currency": "CAD",
      "airline": "United",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-26+through+2027-01-05&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
+    },
+    {
+     "source": "Google Flights",
+     "price": 1081,
+     "currency": "CAD",
+     "airline": "Air Canada",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     }
    ],
-   "stale": true
+   "stale": false
   },
   {
    "id": "yyz-fco",
@@ -244,32 +244,32 @@
    "cur": "CAD",
    "ahead": 28,
    "stay": 10,
-   "depart": "2026-12-28",
-   "return": "2027-01-07",
+   "depart": "2026-12-29",
+   "return": "2027-01-08",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1427,
+     "price": 1374,
+     "currency": "CAD",
+     "airline": "Air Canada",
+     "stops": 0,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
+    },
+    {
+     "source": "Google Flights",
+     "price": 1409,
      "currency": "CAD",
      "airline": "United",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1478,
+     "price": 1435,
      "currency": "CAD",
      "airline": "Air Canada and Lufthansa",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
-    },
-    {
-     "source": "Google Flights",
-     "price": 1497,
-     "currency": "CAD",
-     "airline": "Air Canada and United",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     }
    ],
    "stale": false
@@ -283,32 +283,32 @@
    "cur": "CAD",
    "ahead": 28,
    "stay": 10,
-   "depart": "2026-12-28",
-   "return": "2027-01-07",
+   "depart": "2026-12-29",
+   "return": "2027-01-08",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1248,
+     "price": 1159,
+     "currency": "CAD",
+     "airline": "Air Canada",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
+    },
+    {
+     "source": "Google Flights",
+     "price": 1237,
      "currency": "CAD",
      "airline": "American and British Airways",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1307,
+     "price": 1288,
      "currency": "CAD",
-     "airline": "Air Canada and United",
+     "airline": "Delta",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
-    },
-    {
-     "source": "Google Flights",
-     "price": 1334,
-     "currency": "CAD",
-     "airline": "Lufthansa and Lufthansa City Airlines",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+LHR+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     }
    ],
    "stale": false
@@ -322,32 +322,32 @@
    "cur": "CAD",
    "ahead": 28,
    "stay": 10,
-   "depart": "2026-12-28",
-   "return": "2027-01-07",
+   "depart": "2026-12-29",
+   "return": "2027-01-08",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1078,
+     "price": 980,
+     "currency": "CAD",
+     "airline": "Air Canada",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
+    },
+    {
+     "source": "Google Flights",
+     "price": 1027,
      "currency": "CAD",
      "airline": "Air Canada",
      "stops": 0,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1198,
+     "price": 1039,
      "currency": "CAD",
-     "airline": "United",
+     "airline": "Air Canada",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
-    },
-    {
-     "source": "Google Flights",
-     "price": 1513,
-     "currency": "CAD",
-     "airline": "Austrian and SWISS",
-     "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-28+through+2027-01-07&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-29+through+2027-01-08&curr=CAD&hl=en"
     }
    ],
    "stale": false
