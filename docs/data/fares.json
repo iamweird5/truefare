@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:30+00:00",
+ "updated": "2026-12-03T06:26+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -155,7 +155,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-06+through+2027-01-27&curr=USD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "jfk-bom",
@@ -194,7 +194,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-06+through+2027-01-27&curr=USD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "yyz-cdg",
@@ -233,7 +233,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2026-12-30+through+2027-01-09&curr=CAD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "yyz-fco",
@@ -272,7 +272,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+FCO+on+2026-12-30+through+2027-01-09&curr=CAD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "yyz-lhr",
@@ -350,7 +350,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+YUL+to+CDG+on+2026-12-30+through+2027-01-09&curr=CAD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   }
  ]
 }
