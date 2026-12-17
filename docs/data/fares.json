@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:50+00:00",
+ "updated": "2026-12-17T04:52+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -49,35 +49,35 @@
    "cur": "CAD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-19",
-   "return": "2027-02-09",
+   "depart": "2027-01-21",
+   "return": "2027-02-11",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1450,
+     "price": 1451,
      "currency": "CAD",
      "airline": "Saudia",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1615,
+     "price": 1655,
      "currency": "CAD",
      "airline": "Delta and Air France",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1688,
+     "price": 1689,
      "currency": "CAD",
      "airline": "Saudia",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
     }
    ],
-   "stale": true
+   "stale": false
   },
   {
    "id": "yvr-del",
@@ -166,8 +166,8 @@
    "cur": "USD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-19",
-   "return": "2027-02-09",
+   "depart": "2027-01-21",
+   "return": "2027-02-11",
    "offers": [
     {
      "source": "Google Flights",
@@ -175,26 +175,26 @@
      "currency": "USD",
      "airline": "Etihad",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-19+through+2027-02-09&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-21+through+2027-02-11&curr=USD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 849,
+     "price": 835,
      "currency": "USD",
-     "airline": "Qatar Airways and IndiGo",
+     "airline": "Etihad and Akasa Air",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-19+through+2027-02-09&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-21+through+2027-02-11&curr=USD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 891,
+     "price": 915,
      "currency": "USD",
-     "airline": "Emirates",
+     "airline": "Virgin Atlantic",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-19+through+2027-02-09&curr=USD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+BOM+on+2027-01-21+through+2027-02-11&curr=USD&hl=en"
     }
    ],
-   "stale": true
+   "stale": false
   },
   {
    "id": "yyz-cdg",
