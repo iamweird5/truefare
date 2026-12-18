@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:53+00:00",
+ "updated": "2026-12-18T04:11+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -10,35 +10,35 @@
    "cur": "CAD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-19",
-   "return": "2027-02-09",
+   "depart": "2027-01-22",
+   "return": "2027-02-12",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 2011,
+     "price": 2073,
      "currency": "CAD",
-     "airline": "Delta and Air France",
-     "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "airline": "EgyptAir",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2011,
+     "price": 2167,
      "currency": "CAD",
-     "airline": "Delta and KLM",
-     "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "airline": "Saudia",
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 2098,
+     "price": 2199,
      "currency": "CAD",
      "airline": "American and British Airways",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-19+through+2027-02-09&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+DEL+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     }
    ],
-   "stale": true
+   "stale": false
   },
   {
    "id": "yyz-bom",
@@ -49,32 +49,32 @@
    "cur": "CAD",
    "ahead": 35,
    "stay": 21,
-   "depart": "2027-01-21",
-   "return": "2027-02-11",
+   "depart": "2027-01-22",
+   "return": "2027-02-12",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 1451,
+     "price": 2100,
      "currency": "CAD",
-     "airline": "Saudia",
+     "airline": "EgyptAir",
      "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1655,
+     "price": 2108,
      "currency": "CAD",
-     "airline": "Delta and Air France",
+     "airline": "Air Canada and Emirates",
      "stops": 2,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 1689,
+     "price": 2141,
      "currency": "CAD",
-     "airline": "Saudia",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-21+through+2027-02-11&curr=CAD&hl=en"
+     "airline": "Aer Lingus and British Airways",
+     "stops": 2,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+BOM+on+2027-01-22+through+2027-02-12&curr=CAD&hl=en"
     }
    ],
    "stale": false
