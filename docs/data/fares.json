@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:36+00:00",
+ "updated": "2026-12-19T16:39+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -205,35 +205,35 @@
    "cur": "CAD",
    "ahead": 28,
    "stay": 10,
-   "depart": "2027-01-12",
-   "return": "2027-01-22",
+   "depart": "2027-01-16",
+   "return": "2027-01-26",
    "offers": [
     {
      "source": "Google Flights",
-     "price": 709,
+     "price": 773,
      "currency": "CAD",
-     "airline": "Porter Airlines and Air Transat",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-12+through+2027-01-22&curr=CAD&hl=en"
+     "airline": "Air Canada",
+     "stops": 0,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-16+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
      "price": 777,
      "currency": "CAD",
      "airline": "Air Canada",
-     "stops": 0,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-12+through+2027-01-22&curr=CAD&hl=en"
+     "stops": 1,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-16+through+2027-01-26&curr=CAD&hl=en"
     },
     {
      "source": "Google Flights",
-     "price": 781,
+     "price": 784,
      "currency": "CAD",
-     "airline": "Air Canada",
-     "stops": 1,
-     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-12+through+2027-01-22&curr=CAD&hl=en"
+     "airline": "Air France",
+     "stops": 0,
+     "link": "https://www.google.com/travel/flights?q=Flights+from+YYZ+to+CDG+on+2027-01-16+through+2027-01-26&curr=CAD&hl=en"
     }
    ],
-   "stale": true
+   "stale": false
   },
   {
    "id": "yyz-fco",
