@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:34+00:00",
+ "updated": "2026-12-25T04:54+00:00",
  "routes": [
   {
    "id": "yyz-del",
@@ -155,7 +155,7 @@
      "link": "https://www.google.com/travel/flights?q=Flights+from+JFK+to+DEL+on+2027-01-28+through+2027-02-18&curr=USD&hl=en"
     }
    ],
-   "stale": false
+   "stale": true
   },
   {
    "id": "jfk-bom",
